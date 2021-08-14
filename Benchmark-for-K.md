@@ -22,4 +22,8 @@
 가이온의 데이터나온 <br/>
 &nbsp; [Gaion Datanaon](https://www.datanaon.com/analysis) <br/>
 <br/>
+투디지트 주식담보 P2P 핀테크 <br/>
+&nbsp; [2Digit](https://www.cctvnews.co.kr/news/articleView.html?idxno=226964)
+<br/>
+<br/>
 _benchmark is for us_
